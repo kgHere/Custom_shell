@@ -1,0 +1,6 @@
+apple 
+orange
+mango
+1
+3
+2

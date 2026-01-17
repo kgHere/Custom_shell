@@ -1,0 +1,12 @@
+README.md
+factorial
+factorial.c
+image-1.png
+makefile
+output.txt
+shell.c
+shell1
+shell1.c
+sortfile.txt
+table
+table.c
